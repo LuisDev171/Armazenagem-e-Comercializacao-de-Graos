@@ -115,3 +115,5 @@ textarea{resize:vertical}input:focus,textarea:focus,select:focus{border-color:va
 .row .item>.mini{align-self:center}
 .seg:has(> :nth-child(4)){grid-template-columns:1fr 1fr}
 .barra.r i{background:var(--bad)}
+
+input[type=file][hidden]{display:none}
